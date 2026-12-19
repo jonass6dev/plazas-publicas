@@ -1,6 +1,44 @@
 {
-  "actualizado": "2026-12-18T12:30:49+00:00",
+  "actualizado": "2026-12-19T11:53:13+00:00",
   "plazas": [
+    {
+      "id": "boe-BOE-A-2026-26597",
+      "titulo": "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Sant Vicent del Raspeig/San Vicente del Raspeig (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "organismo": "Administración Local",
+      "ambito": "local",
+      "provincia": "Alicante",
+      "tipo_proceso": "otro",
+      "num_plazas": null,
+      "plazo_dias": 20,
+      "tipo_dias": "habiles",
+      "fecha_publicacion": "2026-12-19",
+      "fecha_limite": "2027-01-15",
+      "fecha_limite_estimada": true,
+      "estado": "abierto",
+      "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26597",
+      "fuente": "BOE",
+      "coincidencia_cv": "Alicante",
+      "extraido_el": "2026-12-19T11:53:08+00:00"
+    },
+    {
+      "id": "boe-BOE-A-2026-26618",
+      "titulo": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Sueca (Valencia/València), referente a la convocatoria para proveer una plaza.",
+      "organismo": "Administración Local",
+      "ambito": "local",
+      "provincia": "Valencia",
+      "tipo_proceso": "otro",
+      "num_plazas": null,
+      "plazo_dias": 20,
+      "tipo_dias": "habiles",
+      "fecha_publicacion": "2026-12-19",
+      "fecha_limite": "2027-01-15",
+      "fecha_limite_estimada": true,
+      "estado": "abierto",
+      "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26618",
+      "fuente": "BOE",
+      "coincidencia_cv": "Valencia",
+      "extraido_el": "2026-12-19T11:53:08+00:00"
+    },
     {
       "id": "boe-BOE-A-2026-26512",
       "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Personal Docente, de la Conselleria de Educación, Cultura y Universidades, por la que se publica la convocatoria del procedimiento selectivo de concurso-oposición para ingreso, y procedimiento para la adquisición de nuevas especialidades, en los cuerpos de Profesores de Enseñanza Secundaria, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Escuelas Oficiales de Idiomas, Catedráticos de Música y Artes Escénicas, Profesores de Música y Artes Escénicas y Profesores de Artes Plásticas y Diseño.",
@@ -18,7 +56,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26512",
       "fuente": "BOE",
       "coincidencia_cv": "COMUNITAT VALENCIANA",
-      "extraido_el": "2026-12-18T12:30:41+00:00"
+      "extraido_el": "2026-12-19T11:53:00+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26514",
@@ -37,7 +75,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26514",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:41+00:00"
+      "extraido_el": "2026-12-19T11:53:00+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26522",
@@ -56,7 +94,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26522",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:41+00:00"
+      "extraido_el": "2026-12-19T11:53:00+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26529",
@@ -75,7 +113,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26529",
       "fuente": "BOE",
       "coincidencia_cv": "Politècnica de València",
-      "extraido_el": "2026-12-18T12:30:41+00:00"
+      "extraido_el": "2026-12-19T11:53:00+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26436",
@@ -94,7 +132,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26436",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:30:35+00:00"
+      "extraido_el": "2026-12-19T11:52:54+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26437",
@@ -113,7 +151,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26437",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:30:35+00:00"
+      "extraido_el": "2026-12-19T11:52:54+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26456",
@@ -132,7 +170,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26456",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:35+00:00"
+      "extraido_el": "2026-12-19T11:52:54+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26391",
@@ -151,7 +189,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26391",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:30:29+00:00"
+      "extraido_el": "2026-12-19T11:52:48+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26392",
@@ -170,7 +208,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26392",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:30:29+00:00"
+      "extraido_el": "2026-12-19T11:52:48+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26400",
@@ -189,7 +227,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26400",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:30:29+00:00"
+      "extraido_el": "2026-12-19T11:52:48+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26277",
@@ -208,7 +246,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26277",
       "fuente": "BOE",
       "coincidencia_cv": "COMUNITAT VALENCIANA",
-      "extraido_el": "2026-12-18T12:30:23+00:00"
+      "extraido_el": "2026-12-19T11:52:41+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26290",
@@ -227,7 +265,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26290",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:23+00:00"
+      "extraido_el": "2026-12-19T11:52:41+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26294",
@@ -246,7 +284,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26294",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:30:23+00:00"
+      "extraido_el": "2026-12-19T11:52:41+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26193",
@@ -265,7 +303,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26193",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:18+00:00"
+      "extraido_el": "2026-12-19T11:52:36+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26194",
@@ -284,7 +322,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26194",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:18+00:00"
+      "extraido_el": "2026-12-19T11:52:36+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26130",
@@ -303,7 +341,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26130",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:30:13+00:00"
+      "extraido_el": "2026-12-19T11:52:31+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26140",
@@ -322,7 +360,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26140",
       "fuente": "BOE",
       "coincidencia_cv": "Universitat de València",
-      "extraido_el": "2026-12-18T12:30:13+00:00"
+      "extraido_el": "2026-12-19T11:52:31+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26062",
@@ -341,7 +379,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26062",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:07+00:00"
+      "extraido_el": "2026-12-19T11:52:24+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26071",
@@ -360,7 +398,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26071",
       "fuente": "BOE",
       "coincidencia_cv": "Politècnica de València",
-      "extraido_el": "2026-12-18T12:30:07+00:00"
+      "extraido_el": "2026-12-19T11:52:24+00:00"
     },
     {
       "id": "boe-BOE-A-2026-26072",
@@ -379,7 +417,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26072",
       "fuente": "BOE",
       "coincidencia_cv": "Universitat de València",
-      "extraido_el": "2026-12-18T12:30:07+00:00"
+      "extraido_el": "2026-12-19T11:52:24+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25953",
@@ -398,7 +436,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25953",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:01+00:00"
+      "extraido_el": "2026-12-19T11:52:18+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25959",
@@ -417,7 +455,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25959",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:30:01+00:00"
+      "extraido_el": "2026-12-19T11:52:18+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25964",
@@ -436,7 +474,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25964",
       "fuente": "BOE",
       "coincidencia_cv": "Orihuela",
-      "extraido_el": "2026-12-18T12:30:01+00:00"
+      "extraido_el": "2026-12-19T11:52:18+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25863",
@@ -455,7 +493,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25863",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:29:53+00:00"
+      "extraido_el": "2026-12-19T11:52:10+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25868",
@@ -474,7 +512,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25868",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:29:53+00:00"
+      "extraido_el": "2026-12-19T11:52:10+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25869",
@@ -493,7 +531,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25869",
       "fuente": "BOE",
       "coincidencia_cv": "Sagunto",
-      "extraido_el": "2026-12-18T12:29:53+00:00"
+      "extraido_el": "2026-12-19T11:52:10+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25877",
@@ -512,7 +550,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25877",
       "fuente": "BOE",
       "coincidencia_cv": "València",
-      "extraido_el": "2026-12-18T12:29:53+00:00"
+      "extraido_el": "2026-12-19T11:52:10+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25763",
@@ -531,7 +569,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25763",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:29:40+00:00"
+      "extraido_el": "2026-12-19T11:51:55+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25770",
@@ -550,7 +588,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25770",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:40+00:00"
+      "extraido_el": "2026-12-19T11:51:55+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25771",
@@ -569,7 +607,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25771",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:40+00:00"
+      "extraido_el": "2026-12-19T11:51:55+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25773",
@@ -588,7 +626,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25773",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:40+00:00"
+      "extraido_el": "2026-12-19T11:51:55+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25774",
@@ -607,7 +645,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25774",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:29:40+00:00"
+      "extraido_el": "2026-12-19T11:51:55+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25776",
@@ -626,7 +664,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25776",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:29:40+00:00"
+      "extraido_el": "2026-12-19T11:51:55+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25791",
@@ -645,7 +683,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25791",
       "fuente": "BOE",
       "coincidencia_cv": "Castelló de la Plana",
-      "extraido_el": "2026-12-18T12:29:40+00:00"
+      "extraido_el": "2026-12-19T11:51:55+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25800",
@@ -664,7 +702,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25800",
       "fuente": "BOE",
       "coincidencia_cv": "Universitat de València",
-      "extraido_el": "2026-12-18T12:29:40+00:00"
+      "extraido_el": "2026-12-19T11:51:55+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25596",
@@ -679,11 +717,11 @@
       "fecha_publicacion": "2026-12-05",
       "fecha_limite": "2026-12-18",
       "fecha_limite_estimada": true,
-      "estado": "abierto",
+      "estado": "cerrado",
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25596",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:32+00:00"
+      "extraido_el": "2026-12-19T11:51:46+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25598",
@@ -702,7 +740,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25598",
       "fuente": "BOE",
       "coincidencia_cv": "Alacant",
-      "extraido_el": "2026-12-18T12:29:32+00:00"
+      "extraido_el": "2026-12-19T11:51:46+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25603",
@@ -717,11 +755,11 @@
       "fecha_publicacion": "2026-12-05",
       "fecha_limite": "2026-12-18",
       "fecha_limite_estimada": true,
-      "estado": "abierto",
+      "estado": "cerrado",
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25603",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:32+00:00"
+      "extraido_el": "2026-12-19T11:51:46+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25509",
@@ -740,7 +778,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25509",
       "fuente": "BOE",
       "coincidencia_cv": "COMUNITAT VALENCIANA",
-      "extraido_el": "2026-12-18T12:29:23+00:00"
+      "extraido_el": "2026-12-19T11:51:37+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25515",
@@ -755,11 +793,11 @@
       "fecha_publicacion": "2026-12-04",
       "fecha_limite": "2026-12-18",
       "fecha_limite_estimada": true,
-      "estado": "abierto",
+      "estado": "cerrado",
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25515",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:23+00:00"
+      "extraido_el": "2026-12-19T11:51:37+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25516",
@@ -778,7 +816,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25516",
       "fuente": "BOE",
       "coincidencia_cv": "Alacant",
-      "extraido_el": "2026-12-18T12:29:23+00:00"
+      "extraido_el": "2026-12-19T11:51:37+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25518",
@@ -797,7 +835,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25518",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:29:23+00:00"
+      "extraido_el": "2026-12-19T11:51:37+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25525",
@@ -812,11 +850,11 @@
       "fecha_publicacion": "2026-12-04",
       "fecha_limite": "2026-12-18",
       "fecha_limite_estimada": true,
-      "estado": "abierto",
+      "estado": "cerrado",
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25525",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:23+00:00"
+      "extraido_el": "2026-12-19T11:51:37+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25412",
@@ -835,7 +873,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25412",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:15+00:00"
+      "extraido_el": "2026-12-19T11:51:28+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25414",
@@ -854,7 +892,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25414",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:29:15+00:00"
+      "extraido_el": "2026-12-19T11:51:28+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25421",
@@ -873,7 +911,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25421",
       "fuente": "BOE",
       "coincidencia_cv": "Gandia",
-      "extraido_el": "2026-12-18T12:29:15+00:00"
+      "extraido_el": "2026-12-19T11:51:28+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25423",
@@ -892,7 +930,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25423",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:29:15+00:00"
+      "extraido_el": "2026-12-19T11:51:28+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25315",
@@ -911,7 +949,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25315",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:29:07+00:00"
+      "extraido_el": "2026-12-19T11:51:20+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25320",
@@ -930,7 +968,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25320",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:29:07+00:00"
+      "extraido_el": "2026-12-19T11:51:20+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25321",
@@ -949,7 +987,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25321",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:29:07+00:00"
+      "extraido_el": "2026-12-19T11:51:20+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25330",
@@ -968,7 +1006,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25330",
       "fuente": "BOE",
       "coincidencia_cv": "Universitat de València",
-      "extraido_el": "2026-12-18T12:29:07+00:00"
+      "extraido_el": "2026-12-19T11:51:20+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25247",
@@ -987,7 +1025,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25247",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:00+00:00"
+      "extraido_el": "2026-12-19T11:51:12+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25252",
@@ -1006,7 +1044,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25252",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:00+00:00"
+      "extraido_el": "2026-12-19T11:51:12+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25259",
@@ -1025,7 +1063,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25259",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:29:00+00:00"
+      "extraido_el": "2026-12-19T11:51:12+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25260",
@@ -1044,7 +1082,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25260",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:29:00+00:00"
+      "extraido_el": "2026-12-19T11:51:12+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25142",
@@ -1063,7 +1101,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25142",
       "fuente": "BOE",
       "coincidencia_cv": "Sagunto",
-      "extraido_el": "2026-12-18T12:28:52+00:00"
+      "extraido_el": "2026-12-19T11:51:04+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25144",
@@ -1082,7 +1120,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25144",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:52+00:00"
+      "extraido_el": "2026-12-19T11:51:04+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25149",
@@ -1101,7 +1139,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25149",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:52+00:00"
+      "extraido_el": "2026-12-19T11:51:04+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25150",
@@ -1120,7 +1158,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25150",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:52+00:00"
+      "extraido_el": "2026-12-19T11:51:04+00:00"
     },
     {
       "id": "boe-BOE-A-2026-25058",
@@ -1135,11 +1173,11 @@
       "fecha_publicacion": "2026-11-28",
       "fecha_limite": "2026-12-18",
       "fecha_limite_estimada": true,
-      "estado": "abierto",
+      "estado": "cerrado",
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25058",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:49+00:00"
+      "extraido_el": "2026-12-19T11:51:01+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24962",
@@ -1158,7 +1196,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24962",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:40+00:00"
+      "extraido_el": "2026-12-19T11:50:50+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24967",
@@ -1177,7 +1215,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24967",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:40+00:00"
+      "extraido_el": "2026-12-19T11:50:50+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24968",
@@ -1196,7 +1234,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24968",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:40+00:00"
+      "extraido_el": "2026-12-19T11:50:50+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24970",
@@ -1215,7 +1253,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24970",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:40+00:00"
+      "extraido_el": "2026-12-19T11:50:50+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24971",
@@ -1234,7 +1272,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24971",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:40+00:00"
+      "extraido_el": "2026-12-19T11:50:50+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24856",
@@ -1253,7 +1291,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24856",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:33+00:00"
+      "extraido_el": "2026-12-19T11:50:42+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24857",
@@ -1272,7 +1310,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24857",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:33+00:00"
+      "extraido_el": "2026-12-19T11:50:42+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24861",
@@ -1291,7 +1329,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24861",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:33+00:00"
+      "extraido_el": "2026-12-19T11:50:42+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24877",
@@ -1310,7 +1348,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24877",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:33+00:00"
+      "extraido_el": "2026-12-19T11:50:42+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24745",
@@ -1329,7 +1367,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24745",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:28:25+00:00"
+      "extraido_el": "2026-12-19T11:50:34+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24747",
@@ -1348,7 +1386,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24747",
       "fuente": "BOE",
       "coincidencia_cv": "Torrevieja",
-      "extraido_el": "2026-12-18T12:28:25+00:00"
+      "extraido_el": "2026-12-19T11:50:34+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24748",
@@ -1367,7 +1405,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24748",
       "fuente": "BOE",
       "coincidencia_cv": "Torrevieja",
-      "extraido_el": "2026-12-18T12:28:25+00:00"
+      "extraido_el": "2026-12-19T11:50:34+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24751",
@@ -1386,7 +1424,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24751",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:25+00:00"
+      "extraido_el": "2026-12-19T11:50:34+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24637",
@@ -1405,7 +1443,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24637",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:13+00:00"
+      "extraido_el": "2026-12-19T11:50:21+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24639",
@@ -1424,7 +1462,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24639",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:13+00:00"
+      "extraido_el": "2026-12-19T11:50:21+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24640",
@@ -1443,7 +1481,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24640",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:13+00:00"
+      "extraido_el": "2026-12-19T11:50:21+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24643",
@@ -1462,7 +1500,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24643",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:13+00:00"
+      "extraido_el": "2026-12-19T11:50:21+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24644",
@@ -1481,7 +1519,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24644",
       "fuente": "BOE",
       "coincidencia_cv": "Gandia",
-      "extraido_el": "2026-12-18T12:28:13+00:00"
+      "extraido_el": "2026-12-19T11:50:21+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24654",
@@ -1500,7 +1538,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24654",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:13+00:00"
+      "extraido_el": "2026-12-19T11:50:21+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24656",
@@ -1519,7 +1557,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24656",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:13+00:00"
+      "extraido_el": "2026-12-19T11:50:21+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24544",
@@ -1538,7 +1576,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24544",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:28:05+00:00"
+      "extraido_el": "2026-12-19T11:50:13+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24545",
@@ -1557,7 +1595,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24545",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:05+00:00"
+      "extraido_el": "2026-12-19T11:50:13+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24548",
@@ -1576,7 +1614,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24548",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:05+00:00"
+      "extraido_el": "2026-12-19T11:50:13+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24551",
@@ -1595,7 +1633,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24551",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:28:05+00:00"
+      "extraido_el": "2026-12-19T11:50:13+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24463",
@@ -1610,11 +1648,11 @@
       "fecha_publicacion": "2026-11-21",
       "fecha_limite": "2026-12-18",
       "fecha_limite_estimada": true,
-      "estado": "abierto",
+      "estado": "cerrado",
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24463",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:27:57+00:00"
+      "extraido_el": "2026-12-19T11:50:04+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24465",
@@ -1629,11 +1667,11 @@
       "fecha_publicacion": "2026-11-21",
       "fecha_limite": "2026-12-18",
       "fecha_limite_estimada": true,
-      "estado": "abierto",
+      "estado": "cerrado",
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24465",
       "fuente": "BOE",
       "coincidencia_cv": "Alicante",
-      "extraido_el": "2026-12-18T12:27:57+00:00"
+      "extraido_el": "2026-12-19T11:50:04+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24467",
@@ -1652,7 +1690,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24467",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:27:57+00:00"
+      "extraido_el": "2026-12-19T11:50:04+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24473",
@@ -1671,7 +1709,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24473",
       "fuente": "BOE",
       "coincidencia_cv": "Valencia",
-      "extraido_el": "2026-12-18T12:27:57+00:00"
+      "extraido_el": "2026-12-19T11:50:04+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24339",
@@ -1690,7 +1728,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24339",
       "fuente": "BOE",
       "coincidencia_cv": "COMUNITAT VALENCIANA",
-      "extraido_el": "2026-12-18T12:27:53+00:00"
+      "extraido_el": "2026-12-19T11:50:00+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24219",
@@ -1709,7 +1747,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24219",
       "fuente": "BOE",
       "coincidencia_cv": "València",
-      "extraido_el": "2026-12-18T12:27:47+00:00"
+      "extraido_el": "2026-12-19T11:49:54+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24224",
@@ -1728,7 +1766,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24224",
       "fuente": "BOE",
       "coincidencia_cv": "Castellón",
-      "extraido_el": "2026-12-18T12:27:47+00:00"
+      "extraido_el": "2026-12-19T11:49:54+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24243",
@@ -1747,7 +1785,7 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24243",
       "fuente": "BOE",
       "coincidencia_cv": "Universitat de València",
-      "extraido_el": "2026-12-18T12:27:47+00:00"
+      "extraido_el": "2026-12-19T11:49:54+00:00"
     },
     {
       "id": "boe-BOE-A-2026-24151",
